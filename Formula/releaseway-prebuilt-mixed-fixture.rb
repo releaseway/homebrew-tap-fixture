@@ -1,29 +1,29 @@
-# releaseway-version: 1.46777266958.1
-# releaseway-source-commit: efb971c3380d09c75475578375246b82006941ef
+# releaseway-version: 1.48215622833.1
+# releaseway-source-commit: 380719d0b0783aea44ec654c138f97f3a0dd7077
 class ReleasewayPrebuiltMixedFixture < Formula
   desc "Native asymmetric binary fixture for Homebrew platform acceptance"
   homepage "https://github.com/releaseway/release-fixture"
-  url "https://github.com/releaseway/release-fixture/releases/download/homebrew-features-1.46777266958.1/releaseway-native-fixture_macos_arm64.tar.gz"
-  sha256 "81592b612687770f8591dd30ebf4d3a33b432db8c2dbe839f1f488e72dadcf1f"
+  url "https://github.com/releaseway/release-fixture/releases/download/homebrew-features-1.48215622833.1/releaseway-native-fixture_macos_arm64.tar.gz"
+  sha256 "220915f73616a906cb8e5865b33596813cb1b6e0e80fb6b1c3206716ec5def70"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/releaseway/release-fixture/releases/download/homebrew-features-1.46777266958.1/releaseway-native-fixture_macos_arm64.tar.gz"
-      sha256 "81592b612687770f8591dd30ebf4d3a33b432db8c2dbe839f1f488e72dadcf1f"
+      url "https://github.com/releaseway/release-fixture/releases/download/homebrew-features-1.48215622833.1/releaseway-native-fixture_macos_arm64.tar.gz"
+      sha256 "220915f73616a906cb8e5865b33596813cb1b6e0e80fb6b1c3206716ec5def70"
     end
     depends_on arch: :arm64
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/releaseway/release-fixture/releases/download/homebrew-features-1.46777266958.1/releaseway-native-fixture_linux_x86_64.tar.gz"
-      sha256 "a29930fd30b614c2f4dafa5a77d7d168dc9ca268223780feb202445fb8953f82"
+      url "https://github.com/releaseway/release-fixture/releases/download/homebrew-features-1.48215622833.1/releaseway-native-fixture_linux_x86_64.tar.gz"
+      sha256 "2d0a13ecafaf69476a04f1779f26f0255451b6d717918356f4b88738472d8883"
     end
     depends_on arch: :x86_64
   end
 
-  version "1.46777266958.1" if version.to_s != "1.46777266958.1"
+  version "1.48215622833.1" if version.to_s != "1.48215622833.1"
 
   def install
     bin.install "releaseway-native-fixture"
