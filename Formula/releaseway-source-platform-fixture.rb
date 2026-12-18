@@ -1,11 +1,11 @@
-# releaseway-version: 1.50294375373.2
-# releaseway-source-commit: 1fabeed1cb45be76bc3d9021b430397e1eb4fa31
+# releaseway-version: 1.50308918737.1
+# releaseway-source-commit: 4e1c12dd929bf8a117ea89299d5c2947cdcab77e
 class ReleasewaySourcePlatformFixture < Formula
   desc "Native source fixture for Homebrew platform and revision acceptance"
   homepage "https://github.com/releaseway/release-fixture"
-  url "https://github.com/releaseway/release-fixture/archive/1fabeed1cb45be76bc3d9021b430397e1eb4fa31.tar.gz"
-  version "1.50294375373.2"
-  sha256 "779e2ec63740a4c5ddb88821e296e83654f28a5293c1d59565badf59162fa099"
+  url "https://github.com/releaseway/release-fixture/archive/4e1c12dd929bf8a117ea89299d5c2947cdcab77e.tar.gz"
+  version "1.50308918737.1"
+  sha256 "731f682bd8aa7da65296908531017f957fa81b7cf7a3c8dff919b3dc716150d7"
   license "MIT"
 
   depends_on "go" => :build
