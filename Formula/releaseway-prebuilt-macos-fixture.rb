@@ -1,22 +1,22 @@
-# releaseway-version: 1.50258696714.4
-# releaseway-source-commit: 206d00d6e59fa3e38743f71bb5fd4b771e0a1bd5
+# releaseway-version: 1.50294375373.1
+# releaseway-source-commit: 1fabeed1cb45be76bc3d9021b430397e1eb4fa31
 class ReleasewayPrebuiltMacosFixture < Formula
   desc "Native Apple Silicon binary fixture for Homebrew platform acceptance"
   homepage "https://github.com/releaseway/release-fixture"
-  url "https://github.com/releaseway/release-fixture/releases/download/homebrew-features-1.50258696714.4/releaseway-native-fixture_macos_arm64.tar.gz"
-  sha256 "a43e1053bf30984a9438a690df32f189290564360810de60e3614179441a5037"
+  url "https://github.com/releaseway/release-fixture/releases/download/homebrew-features-1.50294375373.1/releaseway-native-fixture_macos_arm64.tar.gz"
+  sha256 "0bbea1ec606b6e4e80c613ea71c99d43d304732e50d86330dd7085ecccbab433"
   license "MIT"
 
   depends_on :macos
   on_macos do
     on_arm do
-      url "https://github.com/releaseway/release-fixture/releases/download/homebrew-features-1.50258696714.4/releaseway-native-fixture_macos_arm64.tar.gz"
-      sha256 "a43e1053bf30984a9438a690df32f189290564360810de60e3614179441a5037"
+      url "https://github.com/releaseway/release-fixture/releases/download/homebrew-features-1.50294375373.1/releaseway-native-fixture_macos_arm64.tar.gz"
+      sha256 "0bbea1ec606b6e4e80c613ea71c99d43d304732e50d86330dd7085ecccbab433"
     end
     depends_on arch: :arm64
   end
 
-  version "1.50258696714.4" if version.to_s != "1.50258696714.4"
+  version "1.50294375373.1" if version.to_s != "1.50294375373.1"
 
   def install
     bin.install "releaseway-native-fixture"
