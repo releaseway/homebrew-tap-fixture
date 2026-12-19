@@ -1,11 +1,11 @@
-# releaseway-version: 1.2.22
-# releaseway-source-commit: 2c24bf57427433ffc5c588772f974e9aec43299a
+# releaseway-version: 1.2.23
+# releaseway-source-commit: 332c7e3ee0af7f3db61f57436340dcccbc856aaa
 class ReleaseSourceFixture < Formula
   desc "Deterministic source archive fixture for Homebrew automation integration tests"
   homepage "https://github.com/releaseway/release-fixture"
-  url "https://github.com/releaseway/release-fixture/archive/2c24bf57427433ffc5c588772f974e9aec43299a.tar.gz"
-  version "1.2.22"
-  sha256 "ce9d37ad4b09c727d039940efdcdc80eaac0010a5ec43698217a0c601cb25def"
+  url "https://github.com/releaseway/release-fixture/archive/332c7e3ee0af7f3db61f57436340dcccbc856aaa.tar.gz"
+  version "1.2.23"
+  sha256 "eb7b6b49e03370d95d7354be78262d661841b1233c584292e6441ae7d3d34993"
   license "MIT"
   version_scheme 1
 
