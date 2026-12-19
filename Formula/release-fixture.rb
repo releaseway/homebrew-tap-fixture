@@ -1,5 +1,5 @@
-# releaseway-version: 1.2.21
-# releaseway-source-commit: 257bae6d422208332f75868642d21072058f4116
+# releaseway-version: 1.2.22
+# releaseway-source-commit: 2c24bf57427433ffc5c588772f974e9aec43299a
 class ReleaseFixture < Formula
   desc "Deterministic release asset fixture for automation integration tests"
   homepage "https://github.com/releaseway/release-fixture"
@@ -8,27 +8,27 @@ class ReleaseFixture < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/releaseway/release-fixture/releases/download/v1.2.21/release-fixture_macos_arm64.tar.gz"
-      sha256 "ecbba15694d77f19e244aadaff2137a4b2a26b3a55b3864d832830e53c7c3cb2"
+      url "https://github.com/releaseway/release-fixture/releases/download/v1.2.22/release-fixture_macos_arm64.tar.gz"
+      sha256 "5efef52fade96d2f764815a070f880010249d0ac39c7f0146c0966945e69ffa7"
     end
     on_intel do
-      url "https://github.com/releaseway/release-fixture/releases/download/v1.2.21/release-fixture_macos_x86_64.tar.gz"
-      sha256 "bc0aef33353058a88c42df687946bb4027fe8c1c459e21d91868acdbd1261ac9"
+      url "https://github.com/releaseway/release-fixture/releases/download/v1.2.22/release-fixture_macos_x86_64.tar.gz"
+      sha256 "e6bcd65424811f5c24e51fbe1fe6917954b227f21657dbaf2e2d024a178ed62f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/releaseway/release-fixture/releases/download/v1.2.21/release-fixture_linux_arm64.tar.gz"
-      sha256 "7ab2a51e7b84250ecdc5340a92fbedf359590b742d898a272de3645fc1218bbf"
+      url "https://github.com/releaseway/release-fixture/releases/download/v1.2.22/release-fixture_linux_arm64.tar.gz"
+      sha256 "d59635ed8f435ee0a65f992dca90aa5bdf901be7658bd91703d1aa2b6618eacb"
     end
     on_intel do
-      url "https://github.com/releaseway/release-fixture/releases/download/v1.2.21/release-fixture_linux_x86_64.tar.gz"
-      sha256 "a85f2376a8e5cdff3ef7a3654e3e5f98629bb8a45f38a569c7982676870d9419"
+      url "https://github.com/releaseway/release-fixture/releases/download/v1.2.22/release-fixture_linux_x86_64.tar.gz"
+      sha256 "a8fad98256145f01c504141794293fd10822998c3cc010ce088e50b230f9c5fb"
     end
   end
 
-  version "1.2.21" if version.to_s != "1.2.21"
+  version "1.2.22" if version.to_s != "1.2.22"
 
   def install
     bin.install "release-fixture"
