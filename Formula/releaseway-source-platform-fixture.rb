@@ -1,10 +1,10 @@
-# releaseway-version: 1.51995960626.1
+# releaseway-version: 1.51995960626.4
 # releaseway-source-commit: f8607a16acf9615662238c431428bc2c986b07db
 class ReleasewaySourcePlatformFixture < Formula
   desc "Native source fixture for Homebrew platform and revision acceptance"
   homepage "https://github.com/releaseway/release-fixture"
   url "https://github.com/releaseway/release-fixture/archive/f8607a16acf9615662238c431428bc2c986b07db.tar.gz"
-  version "1.51995960626.1"
+  version "1.51995960626.4"
   sha256 "da7142403bc65b82b6d9a241a55480030cf6c69f623482e145a424c3ba79bd80"
   license "MIT"
 
